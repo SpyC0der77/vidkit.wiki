@@ -7,11 +7,12 @@ Welcome to the VidKit documentation! This wiki provides comprehensive informatio
 1. [Installation Guide](Installation-Guide)
 2. [Quick Start Guide](Quick-Start-Guide)
 3. [Configuration Reference](Configuration-Reference)
-4. [Advanced Usage](Advanced-Usage)
-5. [Error Handling](Error-Handling)
-6. [API Reference](API-Reference)
-7. [Contributing Guide](Contributing-Guide)
-8. [Troubleshooting](Troubleshooting)
+4. [Examples](Examples)
+5. [Advanced Usage](Advanced-Usage)
+6. [Error Handling](Error-Handling)
+7. [API Reference](API-Reference)
+8. [Contributing Guide](Contributing-Guide)
+9. [Troubleshooting](Troubleshooting)
 
 ## Additional Resources
 
